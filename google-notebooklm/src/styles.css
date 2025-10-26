@@ -1,0 +1,16 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.cursor-pointer{
+    cursor: pointer !important;
+}
+
+.text-blue{
+    color: #4f33d9 !important;
+}
+
+.form-control:focus {
+    box-shadow: none !important;
+}
